@@ -637,7 +637,7 @@ con todos los conciertos y festivales a los que he asistido hasta la fecha:
       type: "concert",
     },
     {
-      name: "Sauron",
+      name: "Saurom",
       startDate: new Date("2026-05-06T00:00:00"),
       image: "/assets/images/blog/senior-metalhead-developer/20260606_sauron.webp",
       type: "concert",
