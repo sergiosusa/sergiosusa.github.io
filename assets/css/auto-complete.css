@@ -26,3 +26,8 @@
 .autocomplete-suggestion:last-child { border-bottom: 0; }
 .autocomplete-suggestion b { font-weight: 600; color: #f89d36; }
 .autocomplete-suggestion.selected { background: rgba(248, 157, 54, 0.12); }
+
+@media (max-width: 767px) {
+    .autocomplete-suggestions { max-width: calc(100vw - 16px); -webkit-overflow-scrolling: touch; }
+    .autocomplete-suggestion { white-space: normal; overflow-wrap: anywhere; text-overflow: clip; }
+}

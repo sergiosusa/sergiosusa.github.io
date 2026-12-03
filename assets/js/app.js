@@ -54,10 +54,76 @@ window.onload = function loader() {
                 window.location = item.getAttribute('data-url');
             }
         });
+
+        keepSuggestionsInViewport(document.querySelector('#search-input'));
     }
 
 } 
 
+
+// Autocomplete: keep suggestions inside the visible screen (mobile)
+function keepSuggestionsInViewport(input) {
+    if (!input || typeof input.updateSC !== 'function') {
+        return;
+    }
+
+    var margin = 8;
+    var minHeight = 120;
+    var originalUpdateSC = input.updateSC;
+
+    function fit() {
+        var container = input.sc;
+        if (!container || container.style.display === 'none') {
+            return;
+        }
+
+        var viewport = window.visualViewport;
+        var viewportLeft = viewport ? viewport.offsetLeft : 0;
+        var viewportTop = viewport ? viewport.offsetTop : 0;
+        var viewportWidth = viewport ? viewport.width : document.documentElement.clientWidth;
+        var viewportHeight = viewport ? viewport.height : window.innerHeight;
+        var rect = input.getBoundingClientRect();
+
+        var width = Math.min(rect.width, viewportWidth - margin * 2);
+        var left = Math.max(rect.left, viewportLeft + margin);
+        left = Math.min(left, viewportLeft + viewportWidth - margin - width);
+
+        container.style.width = Math.round(width) + 'px';
+        container.style.left = Math.round(left + window.pageXOffset) + 'px';
+
+        var availableHeight = Math.floor(viewportTop + viewportHeight - rect.bottom - margin);
+        var maxHeight = Math.max(minHeight, Math.min(254, availableHeight));
+        container.style.maxHeight = maxHeight + 'px';
+        container.maxHeight = maxHeight;
+    }
+
+    input.updateSC = function (resize, next) {
+        originalUpdateSC(resize, next);
+        fit();
+    };
+
+    function reposition() {
+        input.updateSC(1);
+    }
+
+    window.addEventListener('resize', reposition);
+    window.addEventListener('orientationchange', reposition);
+    if (window.visualViewport) {
+        window.visualViewport.addEventListener('resize', reposition);
+        window.visualViewport.addEventListener('scroll', reposition);
+    }
+
+    // On small screens, move the field up so the list fits above the keyboard
+    input.addEventListener('focus', function () {
+        if (window.innerWidth >= 768) {
+            return;
+        }
+        setTimeout(function () {
+            var top = input.getBoundingClientRect().top + window.pageYOffset - 80;
+            window.scrollTo({ top: Math.max(top, 0), behavior: 'smooth' });
+        }, 300);
+    });
+}
 
 // Menu sticky
 function windowScroll() {
