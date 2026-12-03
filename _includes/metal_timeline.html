@@ -1,0 +1,85 @@
+{% assign current_language = page.lang | default: 'es' %}
+{% assign translations = site.data.i18n[current_language] %}
+<div class="timeline" id="timeline"></div>
+
+<script>
+  const events = [
+    {% for event in site.data.conciertos %}
+    {% capture image_path %}{{ site.baseurl }}/assets/images/blog/senior-metalhead-developer/{{ event.image }}{% endcapture %}
+    {
+      name: {{ event.name | jsonify }},
+      startDate: new Date({{ event.start | jsonify }}),
+      {% if event.end %}endDate: new Date({{ event.end | jsonify }}),{% endif %}
+      image: {{ image_path | strip | jsonify }},
+      type: {{ event.type | jsonify }},
+    }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ].sort((a, b) => new Date(a.startDate) - new Date(b.startDate)).reverse();
+
+  function formatDateYMD(date) {
+    const y = date.getFullYear();
+    const m = String(date.getMonth() + 1).padStart(2, '0');
+    const d = String(date.getDate()).padStart(2, '0');
+    return `${y}-${m}-${d}`;
+  }
+
+  const timeline = document.getElementById("timeline");
+  let lastYear = null;
+
+  events.forEach(event => {
+    const eventYear = new Date(event.startDate).getFullYear();
+
+    if (eventYear !== lastYear) {
+      const yearDiv = document.createElement("div");
+      yearDiv.className = "year-marker";
+      yearDiv.textContent = eventYear;
+      timeline.appendChild(yearDiv);
+      lastYear = eventYear;
+    }
+
+    const el = document.createElement("div");
+    el.className = "event " + event.type;
+    let dateDisplay = formatDateYMD(event.startDate);
+
+    if (event.type === "festival" && event.endDate) {
+      dateDisplay = `${formatDateYMD(event.startDate)} - ${formatDateYMD(event.endDate)}`;
+    }
+
+    el.innerHTML = `
+      <div class="event-content">
+        <img loading="lazy" class="expandible" src="${event.image}" alt="${event.name}">
+        <div class="event-details">
+          <h3>${event.name}</h3>
+          <time>${dateDisplay}</time>
+        </div>
+      </div>
+    `;
+    timeline.appendChild(el);
+  });
+</script>
+
+<script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+    const modal = document.getElementById("modal");
+    const modalImg = document.getElementById("modal-img");
+
+    document.addEventListener("click", function (e) {
+      if (e.target.classList.contains("expandible")) {
+        modalImg.src = e.target.src;
+        modal.classList.add("show");
+      } else if (e.target === modal) {
+        modal.classList.remove("show");
+      }
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        modal.classList.remove("show");
+      }
+    });
+  });
+</script>
+
+<div class="image-modal" id="modal">
+  <img id="modal-img" src="" alt="{{ translations.expanded_poster | escape }}">
+</div>

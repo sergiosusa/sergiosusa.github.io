@@ -2,6 +2,7 @@ es:
   site_title: Hola, soy Sergio Susa. Bienvenidos a mi página web.
   keywords: tecnología,programación,javascript,php,java,python,ingeniería,susa,books
   description: Bienvenidos a mi página web personal, aquí encontraréis todo lo que considero que podría ser de interés general y algunos temas “friquis” que me gustaría compartir.
+  expanded_poster: Afiche ampliado
   nav:
     home: Inicio
     about: Sobre mí
@@ -70,6 +71,7 @@ en:
   site_title: Hi, I'm Sergio Susa. Welcome to my website.
   keywords: technology,software development,javascript,php,java,engineering,books
   description: Welcome to my personal website, where I share topics I find interesting, along with a few geeky things.
+  expanded_poster: Expanded poster
   nav:
     home: Home
     about: About
