@@ -18,7 +18,7 @@
                                 <h5 class="mb-3"><a href="{{post.url | prepend: site.baseurl}}" class="title text-dark">{{post.title}}</a> </h5>
                                 <ul class="list-unstyled mb-0 pt-3 border-top d-flex justify-content-between">
                                     <li><a href="{{post.url | prepend: site.baseurl}}" class="text-dark">Leer más <i data-feather="chevron-right" class="fea icon-sm"></i></a></li>
-                                    <li><i class="mdi mdi-calendar-edit me-1"></i>{{post.date | date: '%Y, %b %d'}}&nbsp;&nbsp;</li>
+                                    <li><i class="mdi mdi-calendar-edit me-1"></i>{{post.date | date: '%d/%m/%Y'}}&nbsp;&nbsp;</li>
                                 </ul>
                             </div>
                         </div>
@@ -83,12 +83,12 @@
                     <!-- RECENT POST -->
                     <div class="widget mt-4 pt-2">
                         <div class="p-4 rounded shadow">
-                            <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded text-center">Últimos Post</h6>
+                            <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded text-center">Últimos posts</h6>
                             <div class="mt-4">
                                 {% for post in site.posts limit:3 %}
                                 <div class="clearfix d-flex align-items-center post-recent">
-                                    <div class="post-recent-thumb"> <a href="{{post.url | prepend: site.baseurl}}"> <img alt="img" src="{{ site.baseurl }}/assets/images/blog/{{ post.img-cover }}" class="img-fluid rounded"></a></div>
-                                    <div class="post-recent-content"><a href="{{post.url | prepend: site.baseurl}}">{{ post.title }}</a><span class="text-muted">{{post.date | date: '%Y, %b %d'}}</span></div>
+                                    <div class="post-recent-thumb"> <a href="{{post.url | prepend: site.baseurl}}"> <img alt="{{ post.title }}" src="{{ site.baseurl }}/assets/images/blog/{{ post.img-cover }}" class="img-fluid rounded"></a></div>
+                                    <div class="post-recent-content"><a href="{{post.url | prepend: site.baseurl}}">{{ post.title }}</a><span class="text-muted">{{post.date | date: '%d/%m/%Y'}}</span></div>
                                 </div>
                                 {% endfor%}
                             </div>
@@ -101,16 +101,16 @@
                         <div class="p-4 rounded shadow">
                             <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded">Tags Cloud</h6>
                             <div class="tagcloud mt-4">
-                                <a href="jvascript:void(0)" class="rounded">Business</a>
-                                <a href="jvascript:void(0)" class="rounded">Finance</a>
-                                <a href="jvascript:void(0)" class="rounded">Marketing</a>
-                                <a href="jvascript:void(0)" class="rounded">Fashion</a>
-                                <a href="jvascript:void(0)" class="rounded">Bride</a>
-                                <a href="jvascript:void(0)" class="rounded">Lifestyle</a>
-                                <a href="jvascript:void(0)" class="rounded">Travel</a>
-                                <a href="jvascript:void(0)" class="rounded">Beauty</a>
-                                <a href="jvascript:void(0)" class="rounded">Video</a>
-                                <a href="jvascript:void(0)" class="rounded">Audio</a>
+                                <a href="javascript:void(0)" class="rounded">Business</a>
+                                <a href="javascript:void(0)" class="rounded">Finance</a>
+                                <a href="javascript:void(0)" class="rounded">Marketing</a>
+                                <a href="javascript:void(0)" class="rounded">Fashion</a>
+                                <a href="javascript:void(0)" class="rounded">Bride</a>
+                                <a href="javascript:void(0)" class="rounded">Lifestyle</a>
+                                <a href="javascript:void(0)" class="rounded">Travel</a>
+                                <a href="javascript:void(0)" class="rounded">Beauty</a>
+                                <a href="javascript:void(0)" class="rounded">Video</a>
+                                <a href="javascript:void(0)" class="rounded">Audio</a>
                             </div>
                         </div>
                     </div>-->

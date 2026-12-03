@@ -1,14 +1,14 @@
 # Blog personal de Sergio Susa
 
-Bienvenidos al código fuente de mi blog personal, usa Jekyll como generador estático de sitios webs.
+Bienvenidos al código fuente de mi blog personal, usa Jekyll como generador estático de sitios web.
 
-# Enlaces Importantes:
+# Enlaces importantes:
 
 ## Redes Sociales
 - [Twitter](https://twitter.com/sergiosusa)
-- [Github](https://github.com/sergiosusa)
-- [Youtube](https://www.youtube.com/sergiosusa)
+- [GitHub](https://github.com/sergiosusa)
+- [YouTube](https://www.youtube.com/sergiosusa)
 
-# Poscast
-- [¿Qué me estás container?](https://open.spotify.com/show/7lSX0GlROui9UFK6SsJY3u?si=tIXMllc5RnGNolIG7YnOkA)
-- [Todo está mal](https://open.spotify.com/show/1FBSbmyYqo9AYbFehaoIWu?si=6fiuPtc7RNOudxJljzCdeA)
+# Podcast
+- [¿Qué me estás container?](https://open.spotify.com/show/1FBSbmyYqo9AYbFehaoIWu?si=6fiuPtc7RNOudxJljzCdeA)
+- [Todo está mal](https://open.spotify.com/show/7lSX0GlROui9UFK6SsJY3u?si=tIXMllc5RnGNolIG7YnOkA)

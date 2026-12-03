@@ -13,7 +13,7 @@ layout: main
                         {% assign cat4url = page.category | replace: ' ', '-' | downcase | slugify:"latin" %}
                         <li class="list-inline-item me-3"><i class="mdi mdi-tag-outline me-1"></i><a href="{{site.baseurl}}/blog/categoria/{{cat4url}}" class="text-muted">{{ page.category }}</a></li>
                         <li class="list-inline-item me-3"><i class="mdi mdi-account-heart me-1"></i><a href="javascript:void(0)" class="text-muted">{{ site.author }}</a></li>
-                        <li class="list-inline-item"><i class="mdi mdi-calendar-edit me-1"></i><span class="text-muted">{{page.date | date: '%Y, %b %d'}}</span> </li>
+                        <li class="list-inline-item"><i class="mdi mdi-calendar-edit me-1"></i><span class="text-muted">{{page.date | date: '%d/%m/%Y'}}</span> </li>
                     </ul>
                     <ul class="page-next bg-light d-inline-block py-2 px-4 mt-3 rounded mb-0">
                         <li><a href="{{ site.baseurl }}/" class="text-dark">Inicio</a></li>
@@ -44,7 +44,7 @@ layout: main
             <div class="col-12 text-center">
                 <div class="section-title">
                     <div class="position-relative">
-                        <h4 class="title text-uppercase mb-4">Post Relacionados</h4>
+                        <h4 class="title text-uppercase mb-4">Posts relacionados</h4>
                         <div>
                             <div class="title-box"></div>
                             <div class="title-line"></div>
@@ -83,7 +83,7 @@ layout: main
                         <h5 class="mb-3"><a href="{{ post.url | prepend: site.baseurl }}" class="title text-dark"> {{ post.title }}</a></h5>
                         <ul class="list-unstyled mb-0 pt-3 border-top d-flex justify-content-between">
                             <li><a href="{{ post.url | prepend: site.baseurl }}" class="text-dark">Leer más <i data-feather="chevron-right" class="fea icon-sm"></i></a></li>
-                            <li><i class="mdi mdi-calendar-edit me-1"></i>{{post.date | date: '%Y, %b %d'}}</li>
+                            <li><i class="mdi mdi-calendar-edit me-1"></i>{{post.date | date: '%d/%m/%Y'}}</li>
                         </ul>
                     </div>
                 </div>

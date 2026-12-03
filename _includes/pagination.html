@@ -3,13 +3,13 @@
     <ul class="pagination justify-content-center mb-3 list-unstyled">
         {% if paginator.previous_page %}
             {% if paginator.previous_page == 1 %}
-            <li><a href="{{ site.baseurl }}/blog/" class="pe-3 ps-3 pt-2 pb-2"> Previous</a></li>
+            <li><a href="{{ site.baseurl }}/blog/" class="pe-3 ps-3 pt-2 pb-2"> Anterior</a></li>
             {% else %}
             <li><a href="{{ site.baseurl }}/blog/page/{{ paginator.previous_page }}/" class="pe-3 ps-3 pt-2 pb-2">
-                Previous</a></li>
+                Anterior</a></li>
             {% endif %}
         {% else %}
-            <li><a href="javascript:void(0)" class="pe-3 ps-3 pt-2 pb-2"> Previous</a></li>
+            <li><a href="javascript:void(0)" class="pe-3 ps-3 pt-2 pb-2"> Anterior</a></li>
         {% endif %}
 
         {% for page in (1..paginator.total_pages) %}
@@ -23,9 +23,9 @@
         {% endfor %}
 
         {% if paginator.next_page %}
-            <li><a href="{{ site.baseurl }}/blog/page/{{ paginator.next_page }}/" class="pe-3 ps-3 pt-2 pb-2">Next </a></li>
+            <li><a href="{{ site.baseurl }}/blog/page/{{ paginator.next_page }}/" class="pe-3 ps-3 pt-2 pb-2">Siguiente </a></li>
         {% else %}
-            <li><a href="javascript:void(0)" class="pe-3 ps-3 pt-2 pb-2">Next </a></li>
+            <li><a href="javascript:void(0)" class="pe-3 ps-3 pt-2 pb-2">Siguiente </a></li>
         {% endif %}
     </ul>
 </div>
