@@ -7,6 +7,7 @@ img: aprendiendo-en-la-era-de-la-ia.webp
 img-cover: aprendiendo-en-la-era-de-la-ia-cover.webp
 tags: [ Developer ]
 category: desarrollo-de-software
+ref: learning-in-the-age-of-ai
 ---
 
 Cuando empezaba durante la universidad a aprender algorítmica y programación los problemas que enfrentábamos eran en parte obra de los profesores que impartían las asignaturas, sus planteamientos muy creativos hacían que no fuesen por ejemplo: implementa un camino hamiltoniano o un “quick sort”.

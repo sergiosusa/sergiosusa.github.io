@@ -1,11 +1,13 @@
 <!-- Footer Start -->
+{% assign language = page.lang | default: 'es' %}
+{% assign translations = site.data.i18n[language] %}
 <footer class="footer bg-dark">
     <div class="container">
         <div class="row justify-content-center">
             <div class="col-12 text-center">
                 <a href="#"><img src="{{site.baseurl}}/assets/images/logo-light.png" height="35" alt=""></a>
                 <p class="para-desc mx-auto mt-5">
-                    Si te interesa estar conectado conmigo, no olvides seguirme en mis redes sociales.
+                    {{ translations.footer.follow }}
                 </p>
                 <ul class="list-unstyled mb-0 mt-4 social-icon">
                     {% include social_icons.html %}
@@ -18,7 +20,7 @@
     <div class="container text-foot text-center">
         <p class="mb-0">©
             <script>document.write(new Date().getFullYear())</script>
-            Sergio Susa. Diseñado con <i class="mdi mdi-heart text-danger"></i> por <a href="http://shreethemes.in/"
+            Sergio Susa. {{ translations.footer.credit }} <i class="mdi mdi-heart text-danger"></i> {{ translations.footer.by }} <a href="http://shreethemes.in/"
                                                                                      target="_blank" class="text-reset">Shreethemes</a>.
         </p>
     </div><!--end container-->

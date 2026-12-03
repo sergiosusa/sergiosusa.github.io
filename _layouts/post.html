@@ -2,6 +2,18 @@
 layout: main
 ---
 
+{% assign language = page.lang | default: 'es' %}
+{% assign translations = site.data.i18n[language] %}
+{% if language == 'en' %}
+    {% assign home_url = '/en/' %}
+    {% assign blog_url = '/en/blog/' %}
+    {% assign related_posts = site.en_posts %}
+{% else %}
+    {% assign home_url = '/' %}
+    {% assign blog_url = '/blog/' %}
+    {% assign related_posts = site.posts %}
+{% endif %}
+
 <section class="bg-half d-table w-100" style="background: url('{{ site.baseurl }}/assets/images/blog/{{ page.img }}') center center;" >
     <div class="bg-overlay bg-overlay-white"></div>
     <div class="container">
@@ -11,13 +23,18 @@ layout: main
                     <h1 class="title"> {{page.title}} </h1>
                     <ul class="list-unstyled mt-3">
                         {% assign cat4url = page.category | replace: ' ', '-' | downcase | slugify:"latin" %}
+                        {% assign translated_category = translations.categories[page.category] %}
+                        {% if language == 'en' %}
+                        <li class="list-inline-item me-3"><i class="mdi mdi-tag-outline me-1"></i><a href="{{ site.baseurl }}{{ blog_url }}" class="text-muted">{{ translated_category | default: page.category }}</a></li>
+                        {% else %}
                         <li class="list-inline-item me-3"><i class="mdi mdi-tag-outline me-1"></i><a href="{{site.baseurl}}/blog/categoria/{{cat4url}}" class="text-muted">{{ page.category }}</a></li>
+                        {% endif %}
                         <li class="list-inline-item me-3"><i class="mdi mdi-account-heart me-1"></i><a href="javascript:void(0)" class="text-muted">{{ site.author }}</a></li>
-                        <li class="list-inline-item"><i class="mdi mdi-calendar-edit me-1"></i><span class="text-muted">{{page.date | date: '%d/%m/%Y'}}</span> </li>
+                        <li class="list-inline-item"><i class="mdi mdi-calendar-edit me-1"></i><span class="text-muted">{{ page.date | date: translations.blog.date_format }}</span> </li>
                     </ul>
                     <ul class="page-next bg-light d-inline-block py-2 px-4 mt-3 rounded mb-0">
-                        <li><a href="{{ site.baseurl }}/" class="text-dark">Inicio</a></li>
-                        <li><a class="text-primary" href="{{ site.baseurl }}/blog/" >Blog</a></li>
+                        <li><a href="{{ site.baseurl }}{{ home_url }}" class="text-dark">{{ translations.blog.home }}</a></li>
+                        <li><a class="text-primary" href="{{ site.baseurl }}{{ blog_url }}" >{{ translations.blog.title }}</a></li>
                     </ul>
                 </div>
             </div>
@@ -44,7 +61,7 @@ layout: main
             <div class="col-12 text-center">
                 <div class="section-title">
                     <div class="position-relative">
-                        <h4 class="title text-uppercase mb-4">Posts relacionados</h4>
+                        <h4 class="title text-uppercase mb-4">{{ translations.blog.related_posts }}</h4>
                         <div>
                             <div class="title-box"></div>
                             <div class="title-line"></div>
@@ -56,13 +73,9 @@ layout: main
 
         <div class="row">
             {% assign randomPost = "" | split: ',' %}
-            {% for category in site.categories %}
-                {% if category[0] == page.category %}
-                    {% for post in category[1] %}
-                        {% if post.title != page.title  %}
-                            {% assign randomPost = randomPost | push: post %}
-                        {% endif %}
-                    {% endfor %}
+            {% for post in related_posts %}
+                {% if post.category == page.category and post.title != page.title %}
+                    {% assign randomPost = randomPost | push: post %}
                 {% endif %}
             {% endfor %}
 
@@ -71,19 +84,24 @@ layout: main
             {% for post in randomPost %}
             <div class="col-lg-4 col-md-6 col-12 mt-4 pt-2">
                 <div class="blog-post rounded shadow">
-                    <a href="{{site.baseurl}}/blog/categoria/{{cat4url}}" class="text-dark">
+                    <a href="{{ post.url | prepend: site.baseurl }}" class="text-dark">
                         <img src="{{ site.baseurl }}/assets/images/blog/{{ post.img-cover }}" class="img-fluid rounded-top" alt="">
                     </a>
                     <div class="content pt-4 pb-4 p-3">
                         <ul class="list-unstyled d-flex justify-content-between post-meta">
                             <li><i data-feather="user" class="fea icon-sm me-1"></i><a href="javascript:void(0)" class="text-dark">{{ site.author }}</a></li>
                             {% assign cat4url = post.category | replace: ' ', '-' | downcase | slugify:"latin" %}
+                            {% assign translated_category = translations.categories[post.category] %}
+                            {% if language == 'en' %}
+                            <li><i data-feather="tag" class="fea icon-sm me-1"></i><a href="{{ site.baseurl }}{{ blog_url }}" class="text-dark">{{ translated_category | default: post.category }}</a></li>
+                            {% else %}
                             <li><i data-feather="tag" class="fea icon-sm me-1"></i><a href="{{site.baseurl}}/blog/categoria/{{cat4url}}" class="text-dark">{{ post.category }}</a></li>
+                            {% endif %}
                         </ul>
                         <h5 class="mb-3"><a href="{{ post.url | prepend: site.baseurl }}" class="title text-dark"> {{ post.title }}</a></h5>
                         <ul class="list-unstyled mb-0 pt-3 border-top d-flex justify-content-between">
-                            <li><a href="{{ post.url | prepend: site.baseurl }}" class="text-dark">Leer más <i data-feather="chevron-right" class="fea icon-sm"></i></a></li>
-                            <li><i class="mdi mdi-calendar-edit me-1"></i>{{post.date | date: '%d/%m/%Y'}}</li>
+                            <li><a href="{{ post.url | prepend: site.baseurl }}" class="text-dark">{{ translations.home.read_more }} <i data-feather="chevron-right" class="fea icon-sm"></i></a></li>
+                            <li><i class="mdi mdi-calendar-edit me-1"></i>{{ post.date | date: translations.blog.date_format }}</li>
                         </ul>
                     </div>
                 </div>

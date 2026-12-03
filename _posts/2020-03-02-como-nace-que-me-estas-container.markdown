@@ -7,6 +7,7 @@ img: como-nace-que-me-estas-container.webp
 img-cover: como-nace-que-me-estas-container-cover.webp
 tags: [podcast,informática]
 category: irl
+ref: the-birth-of-que-me-estas-container
 ---
 
 La idea de hacer este podcast surgió luego de que me comprometiese a participar en uno: <a href="https://open.spotify.com/show/7lSX0GlROui9UFK6SsJY3u" target="_blank">"Todo está mal"</a> y, ya que iba a hacer una inversión en equipamiento, lo más lógico para mí era aprovecharlo y montar mi propio chiringuito. 

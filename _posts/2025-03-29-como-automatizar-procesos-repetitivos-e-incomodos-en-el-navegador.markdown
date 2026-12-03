@@ -8,6 +8,7 @@ img: como-automatizar-procesos-repetitivos-e-incomodos-en-el-navegador.webp
 img-cover: como-automatizar-procesos-repetitivos-e-incomodos-en-el-navegador-cover.webp
 tags: [ programación,userscript,javascript ]
 category: desarrollo-de-software
+ref: automate-repetitive-and-annoying-browser-tasks
 ---
 
 Han pasado años desde que empecé a usar los userscripts, primero, como hobby, al automatizar cosas que quería hacer en

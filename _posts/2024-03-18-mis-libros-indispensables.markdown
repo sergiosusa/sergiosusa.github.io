@@ -7,6 +7,7 @@ img: mis-libros-indispensables-cover.webp
 img-cover: mis-libros-indispensables-small-cover.webp
 tags: [libros,autoaprendizaje]
 category: desarrollo-de-software
+ref: essential-books
 ---
      
 <script>

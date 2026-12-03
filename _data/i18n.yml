@@ -1,0 +1,136 @@
+es:
+  site_title: Hola, soy Sergio Susa. Bienvenidos a mi página web.
+  keywords: tecnología,programación,javascript,php,java,python,ingeniería,susa,books
+  description: Bienvenidos a mi página web personal, aquí encontraréis todo lo que considero que podría ser de interés general y algunos temas “friquis” que me gustaría compartir.
+  nav:
+    home: Inicio
+    about: Sobre mí
+    projects: Proyectos
+    blog: Blog
+    contact: Contacto
+    open_menu: Abrir menú
+    language: English
+  home:
+    resume: Ver currículum
+    role_prefix: Soy
+    role: ingeniero de software
+    experience_before: Con más de
+    experience_after: años de experiencia en el desarrollo de soluciones tecnológicas en empresas innovadoras en dos continentes y con equipos multidisciplinarios.
+    profile: Soy creativo, innovador, trabajador, dedicado, receptivo a nuevos retos y siempre en busca de mejora personal y profesional.
+    biography: Biografía
+    hobbies_title: Hobbies e intereses
+    hobbies_intro: Todos tenemos nuestro lado friqui, a esto me dedico en mi tiempo libre.
+    music: Música
+    games: Videojuegos
+    technology: Tecnología
+    coffee: Café
+    podcast: Podcast
+    reading: Lectura
+    services_title: ¿En qué puedo ayudarte?
+    contact: Contáctame
+    technology_consulting: Consultoría en tecnología
+    consulting_description: ¿Quieres llevar tu negocio a otro nivel? Te ayudo a hacerlo a través de la tecnología.
+    web_development: Desarrollo de aplicaciones web
+    web_description: En la actualidad, un negocio que no esté en internet literalmente no existe. Puedo ayudarte a incursionar con soluciones a la medida.
+    teaching: Profesor de informática
+    teaching_description: Enseño todos los niveles de informática, desde uso de herramientas hasta niveles avanzados de programación.
+    projects_title: Proyectos
+    projects_intro: 'Os presento los proyectos con los que colaboro de alguna forma:'
+    all_projects: Todos
+    websites: Sitios web
+    podcast_paused: Podcast (En pausa)
+    podcast_cancelled: Podcast (Cancelado)
+    website: Sitio web
+    blog_intro: Espacio para el pensamiento y la innovación.
+    read_more: Leer más
+    go_to_blog: Ir al Blog
+  blog:
+    author: Autor
+    search: Búsqueda
+    search_placeholder: Buscar palabras clave...
+    search_button: Buscar
+    categories: Categorías
+    latest_posts: Últimos posts
+    related_posts: Posts relacionados
+    home: Inicio
+    title: Blog
+    previous: Anterior
+    next: Siguiente
+    date_format: '%d/%m/%Y'
+  footer:
+    follow: Si te interesa estar conectado conmigo, no olvides seguirme en mis redes sociales.
+    credit: Diseñado con
+    by: por
+  categories:
+    opinion: Opinión
+    irl: Vida personal
+    desarrollo-de-software: Desarrollo de software
+    tecnologia: Tecnología
+en:
+  site_title: Hi, I'm Sergio Susa. Welcome to my website.
+  keywords: technology,software development,javascript,php,java,engineering,books
+  description: Welcome to my personal website, where I share topics I find interesting, along with a few geeky things.
+  nav:
+    home: Home
+    about: About
+    projects: Projects
+    blog: Blog
+    contact: Contact
+    open_menu: Open menu
+    language: Español
+  home:
+    resume: View résumé
+    role_prefix: I am a
+    role: software engineer
+    experience_before: Over
+    experience_after: years of experience building technology solutions at innovative companies across two continents and working with multidisciplinary teams.
+    profile: I am creative, innovative, dedicated, and always open to new challenges and personal and professional growth.
+    biography: Biography (in Spanish)
+    hobbies_title: Hobbies and interests
+    hobbies_intro: We all have a geeky side; here is how I spend my free time.
+    music: Music
+    games: Video games
+    technology: Technology
+    coffee: Coffee
+    podcast: Podcasting
+    reading: Reading
+    services_title: How can I help you?
+    contact: Contact me
+    technology_consulting: Technology consulting
+    consulting_description: Want to take your business to the next level? I can help you do it with technology.
+    web_development: Web application development
+    web_description: Today, a business without an online presence is practically invisible. I can help you get online with tailored solutions.
+    teaching: Computer science instructor
+    teaching_description: I teach all levels of computing, from using everyday tools to advanced programming.
+    projects_title: Projects
+    projects_intro: 'Here are some of the projects I have contributed to:'
+    all_projects: All
+    websites: Websites
+    podcast_paused: Podcast (on hiatus)
+    podcast_cancelled: Podcast (discontinued)
+    website: Website
+    blog_intro: A space for thought and innovation.
+    read_more: Read more
+    go_to_blog: Visit the blog
+  blog:
+    author: Author
+    search: Search
+    search_placeholder: Search keywords...
+    search_button: Search
+    categories: Categories
+    latest_posts: Latest posts
+    related_posts: Related posts
+    home: Home
+    title: Blog
+    previous: Previous
+    next: Next
+    date_format: '%b %d, %Y'
+  footer:
+    follow: Stay connected with me by following my social media accounts.
+    credit: Designed with
+    by: by
+  categories:
+    opinion: Opinion
+    irl: Personal
+    desarrollo-de-software: Software development
+    tecnologia: Technology

@@ -1,0 +1,27 @@
+{% assign requested_language = include.lang | default: page.lang | default: 'es' %}
+{% assign target_path = '/' %}
+{% if requested_language == 'en' %}
+    {% assign target_path = '/en/' %}
+    {% if page.ref == 'home' %}
+        {% assign target_path = '/en/' %}
+    {% elsif page.ref == 'blog' %}
+        {% assign target_path = '/en/blog/' %}
+    {% elsif page.ref %}
+        {% assign translation = site.en_posts | where: 'ref', page.ref | first %}
+        {% if translation %}
+            {% assign target_path = translation.url %}
+        {% endif %}
+    {% endif %}
+{% else %}
+    {% if page.ref == 'home' %}
+        {% assign target_path = '/' %}
+    {% elsif page.ref == 'blog' %}
+        {% assign target_path = '/blog/' %}
+    {% elsif page.ref %}
+        {% assign translation = site.posts | where: 'ref', page.ref | first %}
+        {% if translation %}
+            {% assign target_path = translation.url %}
+        {% endif %}
+    {% endif %}
+{% endif %}
+{{ target_path | prepend: site.baseurl }}

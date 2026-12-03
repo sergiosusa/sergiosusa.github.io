@@ -1,3 +1,12 @@
+{% assign language = page.lang | default: 'es' %}
+{% assign translations = site.data.i18n[language] %}
+{% if language == 'en' %}
+    {% assign blog_url = '/en/blog/' %}
+    {% assign recent_posts = site.en_posts | sort: 'date' | reverse %}
+{% else %}
+    {% assign blog_url = '/blog/' %}
+    {% assign recent_posts = site.posts %}
+{% endif %}
 <section class="section">
     <div class="container">
         <div class="row">
@@ -13,18 +22,23 @@
                                 <ul class="list-unstyled d-flex justify-content-between post-meta">
                                     <li><i data-feather="user" class="fea icon-sm me-1"></i><a href="javascript:void(0)" class="text-dark">{{ site.author }}</a></li>
                                     {% assign cat4url = post.category | replace: ' ', '-' | downcase | slugify:"latin" %}
+                                    {% assign translated_category = translations.categories[post.category] %}
+                                    {% if language == 'en' %}
+                                    <li><i data-feather="tag" class="fea icon-sm me-1"></i><a href="{{ site.baseurl }}{{ blog_url }}" class="text-dark">{{ translated_category | default: post.category }}</a></li>
+                                    {% else %}
                                     <li><i data-feather="tag" class="fea icon-sm me-1"></i><a href="{{site.baseurl}}/blog/categoria/{{cat4url}}" class="text-dark">{{ post.category }}</a></li>
+                                    {% endif %}
                                 </ul>
                                 <h5 class="mb-3"><a href="{{post.url | prepend: site.baseurl}}" class="title text-dark">{{post.title}}</a> </h5>
                                 <ul class="list-unstyled mb-0 pt-3 border-top d-flex justify-content-between">
-                                    <li><a href="{{post.url | prepend: site.baseurl}}" class="text-dark">Leer más <i data-feather="chevron-right" class="fea icon-sm"></i></a></li>
-                                    <li><i class="mdi mdi-calendar-edit me-1"></i>{{post.date | date: '%d/%m/%Y'}}&nbsp;&nbsp;</li>
+                                    <li><a href="{{post.url | prepend: site.baseurl}}" class="text-dark">{{ translations.home.read_more }} <i data-feather="chevron-right" class="fea icon-sm"></i></a></li>
+                                    <li><i class="mdi mdi-calendar-edit me-1"></i>{{ post.date | date: translations.blog.date_format }}&nbsp;&nbsp;</li>
                                 </ul>
                             </div>
                         </div>
                     </div>
                     {% endfor %}
-                    {% include pagination.html %}
+                    {% if language == 'es' %}{% include pagination.html %}{% endif %}
                 </div>
             </div>
 
@@ -34,7 +48,7 @@
                     <!-- AUTHOR -->
                     <div class="widget">
                         <div class="p-4 rounded shadow">
-                            <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded text-center">Autor</h6>
+                            <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded text-center">{{ translations.blog.author }}</h6>
                             <div class="text-center author mt-4">
                                 <img src="{{site.baseurl}}/assets/images/sergio-susa.webp" class="avatar avatar-md shadow border mx-auto rounded-circle" alt="">
                                 <div class="mt-4">
@@ -52,12 +66,12 @@
                     <!-- SEARCH -->
                     <div class="widget mt-4 pt-2">
                         <div class="p-4 rounded shadow">
-                            <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded text-center">Búsqueda</h6>
+                            <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded text-center">{{ translations.blog.search }}</h6>
                             <div id="search2" class="widget-search mt-4 mb-0">
                                 <form role="search" method="get" id="searchform" class="searchform">
                                     <div>
-                                        <input type="text" class="border rounded" name="search" id="search-input" placeholder="Buscar palabras clave..." />
-                                        <input type="submit" id="searchsubmit" value="Buscar">
+                                        <input type="text" class="border rounded" name="search" id="search-input" placeholder="{{ translations.blog.search_placeholder }}" />
+                                        <input type="submit" id="searchsubmit" value="{{ translations.blog.search_button }}">
                                     </div>
                                 </form>
                             </div>
@@ -68,13 +82,21 @@
                     <!-- CATEGORIES -->
                     <div class="widget mt-4 pt-2">
                         <div class="p-4 rounded shadow">
-                            <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded text-center">Categorías</h6>
+                            <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded text-center">{{ translations.blog.categories }}</h6>
                             <ul class="list-unstyled mt-4 mb-0 catagories">
-                                {% assign sortedCategories = site.categories | sort %}
-                                {% for category in sortedCategories %}
-                                {% assign cat4url = category[0] | replace: ' ', '-' | downcase | slugify:"latin" %}
-                                <li class="d-flex justify-content-between"><a href="{{site.baseurl}}/blog/categoria/{{cat4url}}">{{ category[0] | replace: "-", " " | capitalize }}</a> <span>{{ category[1].size }}</span></li>
-                                {% endfor %}
+                                {% if language == 'en' %}
+                                    {% assign sortedCategories = site.en_posts | group_by: 'category' | sort: 'name' %}
+                                    {% for category in sortedCategories %}
+                                    {% assign translated_category = translations.categories[category.name] %}
+                                    <li class="d-flex justify-content-between"><a href="{{ site.baseurl }}{{ blog_url }}">{{ translated_category | default: category.name | replace: "-", " " | capitalize }}</a> <span>{{ category.size }}</span></li>
+                                    {% endfor %}
+                                {% else %}
+                                    {% assign sortedCategories = site.categories | sort %}
+                                    {% for category in sortedCategories %}
+                                    {% assign cat4url = category[0] | replace: ' ', '-' | downcase | slugify:"latin" %}
+                                    <li class="d-flex justify-content-between"><a href="{{site.baseurl}}/blog/categoria/{{cat4url}}">{{ category[0] | replace: "-", " " | capitalize }}</a> <span>{{ category[1].size }}</span></li>
+                                    {% endfor %}
+                                {% endif %}
                             </ul>
                         </div>
                     </div>
@@ -83,12 +105,12 @@
                     <!-- RECENT POST -->
                     <div class="widget mt-4 pt-2">
                         <div class="p-4 rounded shadow">
-                            <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded text-center">Últimos posts</h6>
+                            <h6 class="widget-title font-weight-bold pt-2 pb-2 bg-light rounded text-center">{{ translations.blog.latest_posts }}</h6>
                             <div class="mt-4">
-                                {% for post in site.posts limit:3 %}
+                                {% for post in recent_posts limit:3 %}
                                 <div class="clearfix d-flex align-items-center post-recent">
                                     <div class="post-recent-thumb"> <a href="{{post.url | prepend: site.baseurl}}"> <img alt="{{ post.title }}" src="{{ site.baseurl }}/assets/images/blog/{{ post.img-cover }}" class="img-fluid rounded"></a></div>
-                                    <div class="post-recent-content"><a href="{{post.url | prepend: site.baseurl}}">{{ post.title }}</a><span class="text-muted">{{post.date | date: '%d/%m/%Y'}}</span></div>
+                                    <div class="post-recent-content"><a href="{{post.url | prepend: site.baseurl}}">{{ post.title }}</a><span class="text-muted">{{ post.date | date: translations.blog.date_format }}</span></div>
                                 </div>
                                 {% endfor%}
                             </div>

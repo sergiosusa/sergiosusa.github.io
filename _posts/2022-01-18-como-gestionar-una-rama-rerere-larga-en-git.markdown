@@ -7,6 +7,7 @@ img: como-gestionar-una-rama-rerere-larga-en-git.webp
 img-cover: como-gestionar-una-rama-rerere-larga-en-git-cover.webp
 tags: [ git, rerere ]
 category: desarrollo-de-software
+ref: managing-a-long-lived-git-branch-with-rerere
 ---
 
 

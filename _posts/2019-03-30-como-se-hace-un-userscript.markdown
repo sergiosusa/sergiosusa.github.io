@@ -7,6 +7,7 @@ img: como-se-hace-un-userscript.webp
 img-cover: como-se-hace-un-userscript-cover.webp
 tags: [programación,userscript,javascript]
 category: desarrollo-de-software
+ref: how-to-make-a-userscript
 ---
 
 Como lo comenté en el episodio # 1 de mi podcast (¿Qué me estás container?), he grabado un video enseñando cómo se estructura un userscript, cómo se instala en Chrome y en otros navegadores y el potencial que tiene esta herramienta en el día a día.

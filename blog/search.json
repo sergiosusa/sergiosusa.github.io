@@ -2,7 +2,8 @@
 layout: none
 ---
 var searchJson = [
-  {% for post in site.posts %}
+  {% assign searchable_posts = site.posts | concat: site.en_posts %}
+  {% for post in searchable_posts %}
   [
     "{{ post.title | escape }}",
     "{{ site.baseurl }}{{ post.url }}",

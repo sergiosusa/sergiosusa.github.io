@@ -7,6 +7,7 @@ img: la-developer-experience-empieza-por-ti.webp
 img-cover: la-developer-experience-empieza-por-ti-cover.webp
 tags: [ Developer ]
 category: desarrollo-de-software
+ref: developer-experience-starts-with-you
 ---
 
 Llevo años escuchando a equipos, departamentos y empresas hablar de cómo mejorar la “Developer Experience”, para quienes

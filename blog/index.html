@@ -1,6 +1,8 @@
 ---
 layout: main
 title: Blog
+lang: es
+ref: blog
 ---
 
 <section class="bg-half d-table w-100" style="background: url('{{site.baseurl}}/assets/images/blog/blog-header.webp')center center;">
@@ -11,9 +13,9 @@ title: Blog
                 <div class="page-next-level">
                     <h1 class="title"> Blog </h1>
                     <ul class="page-next bg-light d-inline-block py-2 px-4 mt-3 rounded mb-0">
-                        <li><a href="{{ site.baseurl }}/" class="text-dark">Inicio</a></li>
+                        <li><a href="{{ site.baseurl }}/" class="text-dark">{{ site.data.i18n.es.blog.home }}</a></li>
                         <li>
-                            <span class="text-primary"> Blog</span>
+                            <span class="text-primary">{{ site.data.i18n.es.blog.title }}</span>
                         </li>
                     </ul>
                 </div>

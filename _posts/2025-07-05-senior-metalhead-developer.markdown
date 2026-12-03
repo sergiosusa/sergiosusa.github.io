@@ -9,6 +9,7 @@ img: senior-metalhead-developer.webp
 img-cover: senior-metalhead-developer.webp
 tags: [ metal,música,conciertos ]
 category: irl
+ref: senior-metalhead-developer
 ---
 
 No recuerdo exactamente cuándo fue el momento en que empecé a escuchar música y tampoco me recuerdo escuchando nada

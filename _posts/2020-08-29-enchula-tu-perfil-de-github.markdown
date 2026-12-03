@@ -7,6 +7,7 @@ img: enchula-tu-perfil-de-github.webp
 img-cover: enchula-tu-perfil-de-github-cover.webp
 tags: [github]
 category: tecnologia
+ref: spruce-up-your-github-profile
 ---
 
 Hace un par de meses vi en una red social un mensaje de un desarrollador indicando que se podía mostrar el contenido de un README totalmente personalizado en el perfil personal de GitHub. 

@@ -42,3 +42,26 @@ paginate: 8
 paginate_path: "blog/page/:num"
 
 exclude: ["node_modules", "gulpfile.js", "package.json", "yarn.lock"]
+
+collections:
+  en_posts:
+    output: true
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      lang: es
+  - scope:
+      path: ""
+      type: posts
+    values:
+      lang: es
+  - scope:
+      path: ""
+      type: en_posts
+    values:
+      lang: en
+      layout: post
+      permalink: /en/blog/:title/
