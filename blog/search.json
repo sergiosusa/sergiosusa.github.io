@@ -7,6 +7,7 @@ var searchJson = [
   [
     "{{ post.title | escape }}",
     "{{ site.baseurl }}{{ post.url }}",
+    "{{ post.lang | default: 'es' }}"
   ] {% unless forloop.last %},{% endunless %}
   {% endfor %}
 ]

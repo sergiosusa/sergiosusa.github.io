@@ -34,11 +34,15 @@ window.onload = function loader() {
             minChars: 2,
             source: function(term, suggest){
                 term = term.toLowerCase();
+                var language = document.documentElement.lang || 'es';
 
                 var choices = searchJson;
                 var suggestions = [];
-                for (i=0;i<choices.length;i++)
-                    if (~(choices[i][0]+' '+choices[i][1]).toLowerCase().indexOf(term)) suggestions.push(choices[i]);
+                for (var i = 0; i < choices.length; i++) {
+                    if (choices[i][2] === language && choices[i][0].toLowerCase().indexOf(term) !== -1) {
+                        suggestions.push(choices[i]);
+                    }
+                }
                 suggest(suggestions);
             },
             renderItem: function (item, search){
