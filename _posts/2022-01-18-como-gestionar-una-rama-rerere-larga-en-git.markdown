@@ -1,8 +1,8 @@
 ---
 layout: post
 title: ¿Cómo gestionar una Rama Rerere-larga en Git?
-date: 2022-04-18 10:00:00 +0300
-description: Cuando empecé a usar entornos Linux me encantó su terminal, su potencia, versatilidad, rapidez, entre otras características. Razón por la cual siempre intentaré buscar una solución por línea de comandos y no por el entorno gráfico.
+date: 2022-01-18 10:00:00 +0300
+description: Cómo usar “rerere” de Git para que el “merge” final de una rama de larga duración no se convierta en cientos de conflictos.
 img: como-gestionar-una-rama-rerere-larga-en-git.webp
 img-cover: como-gestionar-una-rama-rerere-larga-en-git-cover.webp
 tags: [ git, rerere ]
@@ -10,7 +10,7 @@ category: desarrollo-de-software
 ---
 
 
-Los proyectos de software de gran envergadura con cientos de desarrolladores aportando nuevos desarrollo y corrección de
+Los proyectos de software de gran envergadura con cientos de desarrolladores aportando nuevos desarrollos y correcciones de
 “bugs” afrontan no solo retos a nivel de desarrollo. Hoy hablaré del gran olvidado, la gestión de GIT durante los
 “releases” de versión de larga duración.
 
@@ -20,9 +20,9 @@ siguiente gráfico:
 
 <div style="width: 100%; text-align: center; margin-bottom: 1rem;" class="push-right"><img style="min-width: 350px;max-width: 700px; width: 100%;" alt="Ejemplo de long term branch" src="{{site.baseurl}}/assets/images/blog/como-gestionar-una-rama-rerere-larga-en-git-2.webp"/></div>
 
-A este punto el cómo unir la “feature branch” a “master” sería fácil, aunque puede que tengamos que resolver unos
+En este punto el cómo unir la “feature branch” a “master” sería fácil, aunque puede que tengamos que resolver unos
 cuantos conflictos. Imaginemos ahora que la “feature” es un cambio estructural profundo y toma cerca de 10 meses en
-completar, mientras la rama “master” sigue recibiendo actualizaciones y correcciones de errores.
+completarse, mientras la rama “master” sigue recibiendo actualizaciones y correcciones de errores.
 
 Somos las personas encargadas de realizar el lanzamiento de la nueva versión y nos enfrentamos a un “merge” de 10 meses
 de bifurcación entre las ramas. ¿Veis el problema que nos espera? Seguramente serán cientos de conflictos a arreglar, un

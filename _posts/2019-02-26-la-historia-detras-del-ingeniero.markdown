@@ -44,12 +44,12 @@ turno para todo lo relacionado con la ingeniería. Ramos como el de "Ingeniería
 matemáticos de la ciencia de la Computación" crearon en mí esta incesante curiosidad por lo no aprendido y esas ganas
 por solucionar problemas complejos.
 
-Simultáneamente, combinaba mis estudios con otro de mis hobbies; la música, asistiendo a innumerables conciertos de
+Simultáneamente, combinaba mis estudios con otro de mis hobbies: la música, asistiendo a innumerables conciertos de
 muchas de mis bandas favoritas durante años e intentando aprenderme los mejores éxitos en guitarra. Recuerdo gratamente
 los que, según mi opinión, fueron los mejores conciertos en los que he estado hasta antes de llegar al viejo continente:
 Dark Tranquillity, Therion, Iron Maiden, Kreator, Angra (con Edu, ¡claro!), Nightwish (con Tarja, ¡sin duda!),
 Apocalyptica, Haggard y Shadows Fall -artistas internacionales invitados al Rock Al Parque, el festival latinoamericano
-gratuito más grande del continente- entre muchos otros, cuya calidad llenaron mis expectativas.
+gratuito más grande del continente- entre muchos otros, cuya calidad llenó mis expectativas.
 
 Creé un portal web dedicado a difundir y crear comunidad sobre todo lo relacionado con el rock y el metal en Bogotá,
 MetalBogotá (www.metalbogota.net, ya no existe), convirtiéndose en uno de los cuatro portales más visitados de la escena
@@ -58,17 +58,17 @@ cosas y, lo que les contaré a continuación, no lo pude seguir sosteniendo.
 
 <div class="center-text"><img alt="MetalBogota, portal de apoyo al metal en Colombia" src="{{site.baseurl}}/assets/images/blog/la-historia-detras-del-ingeniero-3.webp" /></div>
 
-Luego de terminar la universidad hice lo que todo egresado hace; ponerse a trabajar. Tuve la fortuna que había estado
+Luego de terminar la universidad hice lo que todo egresado hace: ponerse a trabajar. Tuve la fortuna de que había estado
 trabajando desde segundo año de la universidad desarrollando aplicaciones web y que hice mi práctica en una empresa con
 renombre, así que conseguir un trabajo no fue un problema. Hasta este momento, ya desarrollaba en Java, C++ y un código
 PHP horrible y espaguetoso. Tengo que decir que la suerte me sonrió, justo en este momento en que estaba en una duda
-tecnológica sobre mi futuro, qué lenguaje enfocarme, coincidí en una de las pocas, si no, la única empresa en Colombia,
+tecnológica sobre mi futuro, en qué lenguaje enfocarme, coincidí en una de las pocas, si no, la única empresa en Colombia,
 que hacían y hacen hasta hoy en día, proyectos en Symfony, claro era el 1.1 o 1.2, pero este fue mi primer acercamiento
 a un desarrollo PHP estructurado. Dos años y medio de trabajo ahí, me dejaron un profundo conocimiento del potencial que
 este proyecto tenía.
 
 Pasé por dos empresas tecnológicamente atrasadas que me desmotivaron como ingeniero, tecnologías de hace más de 10 años,
-es en este punto donde decidí fundar mi propia empresa: Easy-Web no solo como una iniciativa de negocio si no para
+es en este punto donde decidí fundar mi propia empresa: Easy-Web no solo como una iniciativa de negocio sino para
 seguir profundizando en temas de desarrollo y poniéndole algo de emoción de la cual carecía en mi trabajo.
 
 Empecé a dirigir pequeños grupos para la realización de proyectos de envergadura mediana y encontré que tenía muchas
@@ -82,7 +82,7 @@ Recordando una de mis grandes aficiones, aproveché mi llegada al viejo continen
 los más grandes festivales de metal, a esos que siempre quise tener cerca pero que, literalmente no existían en
 Suramérica. Asistí a Metal Days (Tolmin, Eslovenia), Hellfest (Clisson, Francia), Leyendas de Rock (Alicante, España),
 Rock Fest BCN (Barcelona, España), Wacken (Wacken, Alemania) y muchos otros. Además tuve la fortuna de conocer a mi
-banda favorita, no solo viéndola en vivo, si no, asistiendo a la firma de autógrafos, me refiero a Ensiferum, una banda
+banda favorita, no solo viéndola en vivo, sino asistiendo a la firma de autógrafos, me refiero a Ensiferum, una banda
 finlandesa de viking metal.
 
 Paralelamente, tuve la oportunidad de pertenecer a los departamentos de tecnología de varias empresas con sede en mi

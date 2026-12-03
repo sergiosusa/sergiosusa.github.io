@@ -9,7 +9,7 @@ tags: [programación,userscript,javascript]
 category: desarrollo-de-software
 ---
 
-Como lo comenté en el episodio # 1 de mi podcast (¿Qué me estás container?), he grabado un video enseñando como se estructura un userscript, como se instala en chrome y en otros navegadores y el potencial que tiene esta herramienta en el día a día.
+Como lo comenté en el episodio # 1 de mi podcast (¿Qué me estás container?), he grabado un video enseñando cómo se estructura un userscript, cómo se instala en Chrome y en otros navegadores y el potencial que tiene esta herramienta en el día a día.
 
 <div class="center-text video-responsive">
 <iframe width="100%" height="315" src="https://www.youtube.com/embed/3O6-bAJeRv0" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -47,20 +47,20 @@ Lo segundo es aprender las partes de un user script, para eso empezaremos viendo
 El ejemplo anterior se divide en dos partes, la "cabecera" o Metadata Block (delimitado por el tag
 ``// ==UserScript==`` y ``// ==/UserScript==`` ) y el resto que es el contenido.
 
-El **Metadata Block** tiene un conjunto de opciones que en nuestro caso de ejemplo, son las mínimas necesarias, revisemos un poco para que son cada una: 
+El **Metadata Block** tiene un conjunto de opciones que en nuestro caso de ejemplo, son las mínimas necesarias, revisemos un poco para qué sirve cada una: 
 
 **@name**: Nombre del script.  
 **@namespace**:    Es una cadena que evita que los scripts colisionen por nombre.   
 **@version**: Se espera un numero de versión (0.1, 0.0.1, 1.0, etc.) que ayudará a la extensión del navegador a actualizar el script si se dispone de una nueva versión.  
 **@description**: Es una pequeña descripción del script.  
 **@author**: Nombre/seudónimo del autor.  
-**@match**: Es una expresión que permite especificar en que páginas se va a ejecutar el script.  
+**@match**: Es una expresión que permite especificar en qué páginas se va a ejecutar el script.  
 **@grant**: Permisos especiales que necesita el script.  
 
 Para más información sobre la "cabecera" o Metadata block y algunos ejemplos, podéis visitar la documentación <a href="https://wiki.greasespot.net/Metadata_Block" target="_blank">oficial</a>.
    
-El **contenido** tiene una estructura bastante simple, es una función anónima que se ejecuta luego de completar el cargado de la página lo que garantiza que podemos interactuar con ella sin ningún temor a que algo no este renderizado; dentro pondremos nuestro código.  
+El **contenido** tiene una estructura bastante simple, es una función anónima que se ejecuta luego de completar el cargado de la página lo que garantiza que podemos interactuar con ella sin ningún temor a que algo no esté renderizado; dentro pondremos nuestro código.  
 
-Lo mejor ahora es ver un ejemplo real y así afianzar lo aprendido, voy a dejar un pequeño script que hice para que todos los que queráis comprar cosas en amazon España con mi enlace de referido no tengáis que ponerlo a mano nunca más. 
+Lo mejor ahora es ver un ejemplo real y así afianzar lo aprendido, voy a dejar un pequeño script que hice para que todos los que queráis comprar cosas en Amazon España con mi enlace de referido no tengáis que ponerlo a mano nunca más. 
 
 <a href="https://github.com/sergiosusa/my-user-scripts/blob/master/stores/my-amazon-affiliate.user.js" target="_blank">My Amazon Affiliate</a>

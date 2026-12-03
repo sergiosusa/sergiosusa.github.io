@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Como automatizar procesos repetitivos e incómodos en el navegador
+title: Cómo automatizar procesos repetitivos e incómodos en el navegador
 date: 2025-03-29 10:00:00 +0300
 description: Han pasado años desde que empecé a usar los userscripts, primero, como hobby, al automatizar cosas que quería hacer en
   el navegador de forma diaria con el objetivo de simplificar su ejecución a un simple clic.
@@ -19,7 +19,7 @@ todos aquellos que usáis algún navegador podréis sacar provecho de esta tecno
 
 Antes de explicar en detalle esta tecnología, me gustaría mostrar un caso real implementado en el proyecto del cual soy
 parte en Seat Code. El proyecto consta de más de quince microservicios que están alojados en una organización con unos
-1.7k repositorios, aunque la interfaz que ofrece github está bien, no es la más óptima para lo que diariamente
+1.7k repositorios, aunque la interfaz que ofrece GitHub está bien, no es la más óptima para lo que diariamente
 necesitábamos.
 
 Decidí crear un nuevo panel con un resumen de nuestros proyectos y accesos directos a los apartados que más usábamos.
@@ -30,12 +30,12 @@ Así quedó:
 </div>
 <br />
 
-Calcular cuanto tiempo me ahorra tener este nuevo panel es complicado, pero estimo que por lo bajo, me ahorra la mitad
-del cada vez que tengo que acceder y no entro pocas veces al día.
+Calcular cuánto tiempo me ahorra tener este nuevo panel es complicado, pero estimo que por lo bajo, me ahorra la mitad
+del tiempo cada vez que tengo que acceder y no entro pocas veces al día.
 
-Lo primero que tenéis que saber es que el lenguaje utilizado es javascript, por lo cual, la extensión de estos archivos
-serán: `.user.js`, lo segundo, es instalar una extensión para que el contenido de estos archivos sean
-inyectados. Acá os dejo una lista para los navegadores más usados:
+Lo primero que tenéis que saber es que el lenguaje utilizado es JavaScript, por lo cual, la extensión de estos archivos
+será: `.user.js`, lo segundo, es instalar una extensión para que el contenido de estos archivos sea
+inyectado. Acá os dejo una lista para los navegadores más usados:
 
 - <a href="https://tampermonkey.net" target="_blank">Tampermonkey (Chrome)</a>
 - <a href="https://www.greasespot.net" target="_blank">Greasemonkey (Firefox)</a>
@@ -79,10 +79,10 @@ Explicaré detalladamente las dos partes que dividen este modelo:
     - `@description`: descripción corta de la funcionalidad del script.
     - `@author`: el autor del script.
     - `@match`: define en qué sitios se ejecutará el script.
-    - `@grant`: indica que el script requiere o no permisos especiales.
+    - `@grant`: indica si el script requiere o no permisos especiales.
 2. Código principal:
     - `(function() { ... })();`: esto es una IIFE (Immediately Invoked Function Expression), es decir, una función que
-      se ejecuta inmediatamente después de definirse. En este caso se ejecutará luego que finalice la carga de la
+      se ejecuta inmediatamente después de definirse. En este caso se ejecutará luego de que finalice la carga de la
       página, aunque se puede modificar de ser necesario.
     - `'use strict'`: activa el modo estricto de JavaScript para prevenir errores comunes y malas prácticas.
     - `// Your code here... `: nuestro código empezará acá.
@@ -113,13 +113,13 @@ target="_blank"}
 Este script agrega botones, gráficas y algún comportamiento en el marketplace de videojuegos más famoso del mundo:
 Steam.
 
-No quiero repetirme explicando el código o que hace, esto lo podéis ver en la descripción y en el código del proyecto,
+No quiero repetirme explicando el código o qué hace, esto lo podéis ver en la descripción y en el código del proyecto,
 que es público.
 
 Lo que sí quiero compartir y explicar es un esqueleto que he creado para organizar el código de los scripts basado en
 las URLs, en las cuales, se inyectan elementos o comportamientos, yo recomiendo su uso, cuando:
 
-- hay que inyectar comportamientos completamente diferentes en más de una página y requieran mucho código.
+- hay que inyectar comportamientos completamente diferentes en más de una página y requieren mucho código.
 - se tienen que inyectar comportamientos que aplican a todo el sitio web junto con los scripts que se aplican a cada
   página de manera individual.
 

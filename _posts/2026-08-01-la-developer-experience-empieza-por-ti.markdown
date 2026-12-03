@@ -24,11 +24,11 @@ no sepan qué es, os pongo la definición moderna:
 
 La definición intenta englobar problemáticas que van desde el trato con las personas de negocio hasta el entorno donde
 ocurren estas interacciones durante el proceso de creación de software. Hay un punto en el cual cada desarrollador tiene
-el control total, hablo del uso de la herramienta fundamental a la hora de desarrollar software (no es la IA, se que
+el control total, hablo del uso de la herramienta fundamental a la hora de desarrollar software (no es la IA, sé que
 muchos esperaban que fuera esa), hablo de tu máquina local.
 
 Dominar el entorno de desarrollo que usas día tras día es posiblemente donde menos atención se presta y donde se pierde
-más tiempo. No voy a entrar a discutir la tecnología usar, porque es un tema que no ayuda a nadie, pero lo que sí voy a
+más tiempo. No voy a entrar a discutir la tecnología que hay que usar, porque es un tema que no ayuda a nadie, pero lo que sí voy a
 enfatizar es que hay que buscar siempre: el mejor y más eficiente uso.
 
 Después de estar presente en cientos de horas de desarrollo puedo enfatizar que los siguientes puntos son los que
@@ -36,7 +36,7 @@ encuentro más críticos y simples de optimizar:
 
 ### Ausencia en el uso de atajos de teclado:
 
-Todo sistema operativo e IDEs cuentan con cientos de atajos que permiten hacer tareas de forma eficiente (si no, quizás
+Todo sistema operativo e IDE cuenta con cientos de atajos que permiten hacer tareas de forma eficiente (si no, quizás
 sea hora de cambiar). Por ejemplo, formatear una clase, crear una interfaz e implementar el esqueleto, eliminar
 “imports” no usados, etc. Son procesos que deberían tomar segundos, pero si en cambio tienes que buscar estas opciones
 en los menús, que no suelen estar fácilmente accesibles y pierdes dos o tres minutos, a la larga, serán horas perdidas a
@@ -44,8 +44,8 @@ nivel de productividad.
 
 Para Mac por ejemplo, existe una aplicación que convierte el “Bloq Mayús” (tecla que no sé por qué existe aún) en una
 tecla mágica con la cual puedes jugar y tener todo un conjunto de atajos asociados, por debajo lo que hace es simular
-que estás presionando ctrl + command + option + function (casi imposible de hacerlo con una mano) por lo que no existen
-conflictos con atajos pre-existentes. La aplicación se llama [Hyperkey](https://hyperkey.app/){:target="_blank" rel="noopener"}.
+que estás presionando ctrl + command + option + function (casi imposible de hacer con una mano) por lo que no existen
+conflictos con atajos preexistentes. La aplicación se llama [Hyperkey](https://hyperkey.app/){:target="_blank" rel="noopener"}.
 
 En mi caso, he configurado esta nueva tecla para organizar mis ventanas (usando otro programa que citaré más adelante):
 
@@ -63,8 +63,8 @@ gastas moviendo tu mano al ratón es tiempo que pierdes, todo lo que tienes que 
 hacer con el teclado de forma más eficiente, si no es el caso, es porque el primer punto citado arriba no se está
 cumpliendo.
 
-Por ejemplo, IntelliJ IDEA (IDE para java de Jetbrains) tiene un panel para mostrar los archivos del proyecto, el típico
-explorador en forma de árbol. Hay personas que cada vez que quieren ocultarlo usan el ratón para hacer click en el guión
+Por ejemplo, IntelliJ IDEA (IDE para Java de JetBrains) tiene un panel para mostrar los archivos del proyecto, el típico
+explorador en forma de árbol. Hay personas que cada vez que quieren ocultarlo usan el ratón para hacer clic en el guion
 que colapsa la sección y para desplegarlo de nuevo hacen clic en el ícono. Este gesto parece insignificante pero si lo
 haces doscientas veces en un día, deja de serlo.
 
@@ -79,7 +79,7 @@ complementar al “Finder”, que es el gestor de archivos, que también es terr
 ayudando a otro ciego.
 
 Raycast es un programa que transforma el “Spotlight” en algo útil, tiene todo un sistema de manejo de ventanas, gestor
-de portapapeles, incluso puedes crear scripts para automatizar tareas en varios lenguajes, notación de texto
+de portapapeles, incluso puedes crear scripts para automatizar tareas en varios lenguajes, notaciones de texto
 reemplazables (por ejemplo: si escribes #tarea automáticamente te reemplaza eso por una plantilla de texto para la
 creación de una tarea), en realidad las opciones son ilimitadas, ya que tiene un sistema de plugins para extenderlo.
 
@@ -101,6 +101,6 @@ Zoom y los “huddles” de Slack.
 
 #### Conclusión
 
-Probablemente, para cada caso particular existan otros puntos que se puede mejorar, la idea de este artículo es dar
+Probablemente, para cada caso particular existan otros puntos que se pueden mejorar, la idea de este artículo es dar
 ejemplos comunes donde se pierde eficiencia por el uso inadecuado o ausencia de las herramientas disponibles e intentar
 fomentar ese espíritu crítico que producirá el cambio en la forma de trabajar mejor y más a gusto.

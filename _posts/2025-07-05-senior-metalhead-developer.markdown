@@ -3,7 +3,7 @@ layout: post
 title: Senior Metalhead Developer
 date: 2025-07-04 10:00:00 +0300
 description:
-  No recuerdo exactamente cuando fue el momento en que me empecé a escuchar música y tampoco me recuerdo escuchando nada
+  No recuerdo exactamente cuándo fue el momento en que empecé a escuchar música y tampoco me recuerdo escuchando nada
   diferente al género que más me gusta, el **METAL** 🤘
 img: senior-metalhead-developer.webp
 img-cover: senior-metalhead-developer.webp
@@ -11,11 +11,11 @@ tags: [ metal,música,conciertos ]
 category: irl
 ---
 
-No recuerdo exactamente cuando fue el momento en que me empecé a escuchar música y tampoco me recuerdo escuchando nada
+No recuerdo exactamente cuándo fue el momento en que empecé a escuchar música y tampoco me recuerdo escuchando nada
 diferente al género que más me gusta, el **METAL** 🤘.
 
-El proceso de descubrimiento musical siempre va de los más mainstream o lo más extremo, yo no sería la excepción. El
-primer álbum original que recuerdo haber tenido fue el "Californication" (1999) de Red hot Chilli Peppers y lo compré
+El proceso de descubrimiento musical siempre va de lo más mainstream a lo más extremo, yo no sería la excepción. El
+primer álbum original que recuerdo haber tenido fue el "Californication" (1999) de Red Hot Chili Peppers y lo compré
 con algún dinero que me regalaron en mi cumpleaños, de ahí en adelante todo fue en aumento.
 
 En esa época la forma de encontrar música era a través de un rudimentario internet a través de AudioGalaxy, Napster,
