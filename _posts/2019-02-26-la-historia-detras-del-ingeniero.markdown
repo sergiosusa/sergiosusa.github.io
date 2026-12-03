@@ -10,92 +10,40 @@ category: irl
 ref: the-story-behind-the-engineer
 ---
 
-Nací el 22 de septiembre de 1986 en la ciudad de Bogotá D.C, para los que no lo saben, es la capital de Colombia, país
-ubicado en Suramérica.
+Nací el 22 de septiembre de 1986 en Bogotá, Colombia.
 
-A la tierna edad de 5 años comenzó mi gusto por la tecnología, edad aproximada en que pude llegar a “jugar” con un
-ordenador. Mi padre lo compró con la última tecnología a la fecha, si mi memoria no me falla, fue un Acer 386 el cual,
-venía equipado con un lector de CD-ROM y disquetes, una tarjeta de sonido Sound Blaster, 12Mb de Ram e incluía una
-impresora HP a color, un monitor que pesaba más que yo y sus periféricos, en fin, un maquinón.
+Mi vínculo con la tecnología comenzó alrededor de los cinco años, cuando tuve mi primer contacto con un ordenador. Mi padre adquirió un Acer 386 equipado con lector de CD-ROM, unidad de disquetes, tarjeta de sonido Sound Blaster, 12 MB de RAM y una impresora HP a color; un equipo avanzado para la época.
 
-Luego de pelearme varios meses con el fabuloso Windows 3.11 y su tutorial sobre el uso de ratón, un día cualquiera mi
-padre llegó con 10 o 12 disquetes a casa y me dijo: “ya viene un técnico que nos va a actualizar el ordenador, presta
-atención para que aprendas”. Dicho y hecho, el técnico instaló Windows 95 y yo tomé atenta nota de todo lo que hacía,
-más adelante esto salvaría mi vida en varias ocasiones luego de dañar el ordenador.
+Tras mis primeros meses familiarizándome con Windows 3.11, llegó un momento que despertó en mí una curiosidad más técnica: un día mi padre trajo una docena de disquetes para actualizar el sistema y me pidió que observara el proceso mientras un técnico instalaba Windows 95. Presté atención a cada paso, y aquel aprendizaje temprano me permitió, poco tiempo después, diagnosticar y reinstalar el sistema por mi cuenta cada vez que algún experimento fallaba.
 
 <div class="push-right"><img alt="mi primer ordenador a los 6 años" src="{{site.baseurl}}/assets/images/blog/la-historia-detras-del-ingeniero-2.webp" /></div>
 
-Los años pasaron y seguí metido en todo este mundo tecnológico, apoyado por mis padres que siempre intentaron darme lo
-necesario para suplir mi curiosidad que, a largo plazo, causaría que mi gusto por los ordenadores influyera en la
-decisión más importante para un recién salido del colegio: ¿qué voy a estudiar? Para sorpresa de mis padres y
-familiares, lo tenía más que claro, la respuesta fue: Ingeniería de Sistemas y Computación. Lo que no sabía es que a
-final de cuentas esto no tendría nada que ver con lo que me imaginaba, pero tengo que admitir que tal vez fue mejor de
-lo que pensaba.
+Con el paso de los años, y gracias al apoyo constante de mis padres, ese interés inicial evolucionó de forma natural hacia la decisión de qué estudiar al terminar el colegio. Elegí Ingeniería de Sistemas y Computación. Aunque la carrera resultó ser muy distinta de lo que imaginaba en un principio, terminó superando mis expectativas y definiendo mi trayectoria profesional.
 
-En el 2004 ingresé a la Universidad de los Andes, reconocida nacional e internacionalmente por su gran nivel académico
-en el área de ingeniería para estudiar lo que siempre soñé.
+En 2004 ingresé a la Universidad de los Andes, una institución reconocida por su exigencia académica en ingeniería.
 
-En aquella época internet se estaba empezando a masificar y era lejano para el común de la gente, los pocos que teníamos
-internet íbamos a la vertiginosa velocidad de 56 kbps usando la línea telefónica e inutilizándola durante su uso. Los
-laboratorios del departamento de Sistemas contaban con la última tecnología disponible e internet por ADSL, era como un
-sueño.
+Por aquel entonces, el acceso a internet aún no estaba generalizado en los hogares; quienes contábamos con conexión navegábamos a 56 kbps a través de la línea telefónica. En contraste, los laboratorios del departamento de Sistemas disponían de equipamiento moderno y conexión ADSL, lo que representaba un entorno ideal para experimentar y aprender.
 
-Durante los siguientes cinco años, luego de superar todas las ramas duras (física, cálculo y algo de química), llegó el
-turno para todo lo relacionado con la ingeniería. Ramos como el de "Ingeniería de Software" o el de "Fundamentos
-matemáticos de la ciencia de la Computación" crearon en mí esta incesante curiosidad por lo no aprendido y esas ganas
-por solucionar problemas complejos.
+Durante los cinco años siguientes, tras superar el ciclo básico de ciencias —física, cálculo y química—, me adentré en las asignaturas propias de la disciplina. Materias como *Ingeniería de Software* y *Fundamentos Matemáticos de la Ciencia de la Computación* consolidaron mi interés por comprender los sistemas en profundidad y abordar problemas complejos con rigor.
 
-Simultáneamente, combinaba mis estudios con otro de mis hobbies: la música, asistiendo a innumerables conciertos de
-muchas de mis bandas favoritas durante años e intentando aprenderme los mejores éxitos en guitarra. Recuerdo gratamente
-los que, según mi opinión, fueron los mejores conciertos en los que he estado hasta antes de llegar al viejo continente:
-Dark Tranquillity, Therion, Iron Maiden, Kreator, Angra (con Edu, ¡claro!), Nightwish (con Tarja, ¡sin duda!),
-Apocalyptica, Haggard y Shadows Fall -artistas internacionales invitados al Rock Al Parque, el festival latinoamericano
-gratuito más grande del continente- entre muchos otros, cuya calidad llenó mis expectativas.
+En paralelo a mis estudios, cultivé otra de mis grandes aficiones: la música, asistiendo a numerosos conciertos y practicando con la guitarra. Entre las presentaciones que más marcaron aquella etapa en Colombia destacan bandas como Dark Tranquillity, Therion, Iron Maiden, Kreator, Angra, Nightwish, Apocalyptica, Haggard o Shadows Fall, muchas de ellas en el marco de Rock al Parque, el festival gratuito más importante del continente.
 
-Creé un portal web dedicado a difundir y crear comunidad sobre todo lo relacionado con el rock y el metal en Bogotá,
-MetalBogotá (www.metalbogota.net, ya no existe), convirtiéndose en uno de los cuatro portales más visitados de la escena
-y estando siempre presente durante los eventos más importantes, lamentablemente, entre el tiempo que demandaban estas
-cosas y, lo que les contaré a continuación, no lo pude seguir sosteniendo.
+De esa inquietud nació *MetalBogotá* (`www.metalbogota.net`, actualmente fuera de línea), un portal web que creé para difundir contenidos y fortalecer la comunidad alrededor del rock y el metal en la ciudad. El proyecto llegó a posicionarse entre los cuatro sitios más visitados de la escena local y tuvo presencia constante en los eventos principales, aunque finalmente tuve que cerrarlo por la falta de tiempo que exigían mis compromisos profesionales.
 
 <div class="center-text"><img alt="MetalBogota, portal de apoyo al metal en Colombia" src="{{site.baseurl}}/assets/images/blog/la-historia-detras-del-ingeniero-3.webp" /></div>
 
-Luego de terminar la universidad hice lo que todo egresado hace: ponerse a trabajar. Tuve la fortuna de que había estado
-trabajando desde segundo año de la universidad desarrollando aplicaciones web y que hice mi práctica en una empresa con
-renombre, así que conseguir un trabajo no fue un problema. Hasta este momento, ya desarrollaba en Java, C++ y un código
-PHP horrible y espaguetoso. Tengo que decir que la suerte me sonrió, justo en este momento en que estaba en una duda
-tecnológica sobre mi futuro, en qué lenguaje enfocarme, coincidí en una de las pocas, si no, la única empresa en Colombia,
-que hacían y hacen hasta hoy en día, proyectos en Symfony, claro era el 1.1 o 1.2, pero este fue mi primer acercamiento
-a un desarrollo PHP estructurado. Dos años y medio de trabajo ahí, me dejaron un profundo conocimiento del potencial que
-este proyecto tenía.
+Al graduarme, la transición al mercado laboral fue fluida: desde segundo año de carrera había trabajado desarrollando aplicaciones web y realicé mis prácticas en una empresa consolidada. Para entonces ya programaba en Java, C++ y un PHP aún poco estructurado. En ese punto de inflexión profesional tuve la oportunidad de incorporarme a una de las pocas compañías en Colombia que apostaban por Symfony —en sus versiones 1.1 y 1.2—. Durante dos años y medio aprendí allí las bases de la arquitectura y el desarrollo profesional en PHP, comprendiendo el potencial del framework desde sus primeras etapas.
 
-Pasé por dos empresas tecnológicamente atrasadas que me desmotivaron como ingeniero, tecnologías de hace más de 10 años,
-es en este punto donde decidí fundar mi propia empresa: Easy-Web no solo como una iniciativa de negocio sino para
-seguir profundizando en temas de desarrollo y poniéndole algo de emoción de la cual carecía en mi trabajo.
+Posteriormente pasé por dos empresas con un marcado rezago tecnológico, trabajando con herramientas de más de una década de antigüedad. Esa falta de evolución me llevó a fundar mi propia iniciativa, *Easy-Web*, tanto como proyecto empresarial como para recuperar el estímulo técnico y seguir profundizando en el desarrollo de software moderno.
 
-Empecé a dirigir pequeños grupos para la realización de proyectos de envergadura mediana y encontré que tenía muchas
-falencias en dirección. Busqué alternativas para formarme y me llamó la atención una en específico, era un Máster en
-Dirección de Proyectos. Pensando que era hora de hacer un cambio en mi vida y aprovechando que no tenía nada que me
-atara además de mi familia, terminé viajando a finales del 2012 a una de las ciudades más bonitas que he conocido, llena
-de cultura,
-historias, mitos y leyendas, además de personas muy valiosas y emprendedoras, hablo de Barcelona.
+Al comenzar a liderar equipos pequeños en proyectos de mediana envergadura, identifiqué carencias importantes en mi formación en gestión y liderazgo. Buscando corregirlas, encontré un Máster en Dirección de Proyectos en España que encajaba con lo que necesitaba. Decidido a dar un giro profesional y personal, a finales de 2012 me trasladé a Barcelona, una ciudad que me atrajo desde el primer momento por su dinamismo, su cultura y su ecosistema emprendedor.
 
-Recordando una de mis grandes aficiones, aproveché mi llegada al viejo continente, donde me instalé a vivir, para ir a
-los más grandes festivales de metal, a esos que siempre quise tener cerca pero que, literalmente no existían en
-Suramérica. Asistí a Metal Days (Tolmin, Eslovenia), Hellfest (Clisson, Francia), Leyendas de Rock (Alicante, España),
-Rock Fest BCN (Barcelona, España), Wacken (Wacken, Alemania) y muchos otros. Además tuve la fortuna de conocer a mi
-banda favorita, no solo viéndola en vivo, sino asistiendo a la firma de autógrafos, me refiero a Ensiferum, una banda
-finlandesa de viking metal.
+Instalado en Europa, también pude cumplir una asignatura pendiente ligada a la música: asistir a algunos de los festivales de metal más importantes del mundo, como MetalDays (Tolmin, Eslovenia), Hellfest (Clisson, Francia), Leyendas del Rock (Alicante, España), Rock Fest BCN (Barcelona, España) y Wacken Open Air (Alemania), además de ver en directo y conocer en persona a mi banda favorita, Ensiferum.
 
-Paralelamente, tuve la oportunidad de pertenecer a los departamentos de tecnología de varias empresas con sede en mi
-nuevo hogar. En ellas conocí probablemente a los mejores profesionales de toda mi carrera y también a muchos de mis
-mejores amigos, destaco en particular a: Ofertix, Atrápalo, Kodify, Holaluz y Seat:Code (hasta la fecha).
+En el plano profesional, he tenido el privilegio de formar parte de los equipos de tecnología de compañías referentes en Barcelona como Ofertix, Atrápalo, Kodify, Holaluz y SEAT:CODE. En cada una de ellas he trabajado junto a profesionales excepcionales, muchos de los cuales se convirtieron en grandes amigos.
 
-Este proceso ha potenciado mis habilidades e inquietudes y me ha permitido abrir nuevas perspectivas creativas en un
-entorno de mejora tecnológica y aprendizaje continuo, muy diferente a lo que estaba acostumbrado. La utilización de
-nuevas tecnologías para el mejoramiento de procesos o simplemente el aprenderlas, han dejado en mí un legado que
-perdurará.
+Este recorrido me ha permitido consolidar mis capacidades técnicas, ampliar mi criterio como ingeniero y mantener una mentalidad de aprendizaje continuo en entornos exigentes y en constante evolución.
 
-Por último y no menos importante, conocí a mi compañera de vida quien me ha dado el regalo más bello de mi vida, una
-niña muy inteligente y amorosa.
+En lo personal, Barcelona también me dio lo más valioso de mi vida: conocer a mi compañera de vida y formar una familia junto a nuestra hija.
 
-Continuará...
+La historia sigue escribiéndose.
