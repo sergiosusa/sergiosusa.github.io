@@ -17,12 +17,12 @@ que yo creía que era indispensable. Pronto, me di cuenta de que esta herramient
 motivo, creo que
 todos aquellos que usáis algún navegador podréis sacar provecho de esta tecnología.
 
-Antés de explicar en detalle esta tecnología, me gustaría mostrar un caso real implementado en el proyecto del cual soy
+Antes de explicar en detalle esta tecnología, me gustaría mostrar un caso real implementado en el proyecto del cual soy
 parte en Seat Code. El proyecto consta de más de quince microservicios que están alojados en una organización con unos
 1.7k repositorios, aunque la interfaz que ofrece github está bien, no es la más óptima para lo que diariamente
 necesitábamos.
 
-Decidí crear un nuevo panel con un resumen de nuestros proyectos y accesos directos a los apartados que más usabamos.
+Decidí crear un nuevo panel con un resumen de nuestros proyectos y accesos directos a los apartados que más usábamos.
 Así quedó:
 
 <div class="center-text">
@@ -75,7 +75,7 @@ Explicaré detalladamente las dos partes que dividen este modelo:
 1. Metadatos:
     - `@name`: nombre del script.
     - `@namespace`: un identificador único.
-    - `@version`: versión del script, necesaría para lanzar actualizaciones.
+    - `@version`: versión del script, necesaria para lanzar actualizaciones.
     - `@description`: descripción corta de la funcionalidad del script.
     - `@author`: el autor del script.
     - `@match`: define en qué sitios se ejecutará el script.
@@ -117,13 +117,13 @@ No quiero repetirme explicando el código o que hace, esto lo podéis ver en la 
 que es público.
 
 Lo que sí quiero compartir y explicar es un esqueleto que he creado para organizar el código de los scripts basado en
-las URLs, en la cuales, se inyectan elementos o comportamientos, yo recomiendo su uso, cuando:
+las URLs, en las cuales, se inyectan elementos o comportamientos, yo recomiendo su uso, cuando:
 
 - hay que inyectar comportamientos completamente diferentes en más de una página y requieran mucho código.
 - se tienen que inyectar comportamientos que aplican a todo el sitio web junto con los scripts que se aplican a cada
   página de manera individual.
 
-Si, por el contrario, son scripts sencillos y muy puntales, no creo que sea necesario utilizar ese extra de complejidad.
+Si, por el contrario, son scripts sencillos y muy puntuales, no creo que sea necesario utilizar ese extra de complejidad.
 
 ## Userscript Skeleton
 

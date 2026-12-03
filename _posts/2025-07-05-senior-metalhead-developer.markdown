@@ -14,11 +14,11 @@ category: irl
 No recuerdo exactamente cuando fue el momento en que me empecé a escuchar música y tampoco me recuerdo escuchando nada
 diferente al género que más me gusta, el **METAL** 🤘.
 
-El proceso de descubrimiento músical siempre va de los más mainstream o lo más extremo, yo no sería la excepción. El
-primer album original que recuerdo haber tenido fue el "Californication" (1999) de Red hot Chilli Peppers y lo compré
-con algún dinero que me regalaron un mi cumpleaños, de ahi en adelante todo fue en aumento.
+El proceso de descubrimiento musical siempre va de los más mainstream o lo más extremo, yo no sería la excepción. El
+primer álbum original que recuerdo haber tenido fue el "Californication" (1999) de Red hot Chilli Peppers y lo compré
+con algún dinero que me regalaron en mi cumpleaños, de ahí en adelante todo fue en aumento.
 
-En esa época la forma de encontrar música era a través de un rudimentario internet a traves de AudioGalaxy, Napster,
+En esa época la forma de encontrar música era a través de un rudimentario internet a través de AudioGalaxy, Napster,
 etc. (P2P) u otros medios más convencionales, la radio o la TV (MTV, cuando era bueno). Soñaba con ver a mis bandas
 favoritas en vivo y aunque asistí a varios festivales gratuitos, el cartel nunca fue completamente de mi agrado.
 
@@ -560,7 +560,7 @@ con todos los conciertos y festivales a los que he asistido hasta la fecha:
       type: "concert",
     },
     {
-      name: "Magö de Oz",
+      name: "Mägo de Oz",
       startDate: new Date("2004-03-21T00:00:00"),
       image: "/assets/images/blog/senior-metalhead-developer/image-not-found.webp",
       type: "concert",

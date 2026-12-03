@@ -38,7 +38,7 @@ encuentro más críticos y simples de optimizar:
 
 Todo sistema operativo e IDEs cuentan con cientos de atajos que permiten hacer tareas de forma eficiente (si no, quizás
 sea hora de cambiar). Por ejemplo, formatear una clase, crear una interfaz e implementar el esqueleto, eliminar
-“imports” no usados, etc. Son procesos que deberían tomar segundos, pero si en cambio tienes que buscar estás opciones
+“imports” no usados, etc. Son procesos que deberían tomar segundos, pero si en cambio tienes que buscar estas opciones
 en los menús, que no suelen estar fácilmente accesibles y pierdes dos o tres minutos, a la larga, serán horas perdidas a
 nivel de productividad.
 
@@ -103,4 +103,4 @@ Zoom y los “huddles” de Slack.
 
 Probablemente, para cada caso particular existan otros puntos que se puede mejorar, la idea de este artículo es dar
 ejemplos comunes donde se pierde eficiencia por el uso inadecuado o ausencia de las herramientas disponibles e intentar
-fomentar ese espíritu crítico que producirá el cambio en la forma de trabajar mejor y mas a gusto.
+fomentar ese espíritu crítico que producirá el cambio en la forma de trabajar mejor y más a gusto.

@@ -59,7 +59,7 @@ El **Metadata Block** tiene un conjunto de opciones que en nuestro caso de ejemp
 
 Para más información sobre la "cabecera" o Metadata block y algunos ejemplos, podéis visitar la documentación <a href="https://wiki.greasespot.net/Metadata_Block" target="_blank">oficial</a>.
    
-El **contenido** tiene una estructura bastante simple, es una función anónima que se ejecuta luego de completar el cargado de la página lo que garantiza que podemos interactual con ella sin ningún temor a que algo no este renderizado; dentro podremos nuestro código.  
+El **contenido** tiene una estructura bastante simple, es una función anónima que se ejecuta luego de completar el cargado de la página lo que garantiza que podemos interactuar con ella sin ningún temor a que algo no este renderizado; dentro pondremos nuestro código.  
 
 Lo mejor ahora es ver un ejemplo real y así afianzar lo aprendido, voy a dejar un pequeño script que hice para que todos los que queráis comprar cosas en amazon España con mi enlace de referido no tengáis que ponerlo a mano nunca más. 
 

@@ -27,12 +27,12 @@ más adelante esto salvaría mi vida en varias ocasiones luego de dañar el orde
 Los años pasaron y seguí metido en todo este mundo tecnológico, apoyado por mis padres que siempre intentaron darme lo
 necesario para suplir mi curiosidad que, a largo plazo, causaría que mi gusto por los ordenadores influyera en la
 decisión más importante para un recién salido del colegio: ¿qué voy a estudiar? Para sorpresa de mis padres y
-familiares, lo tenía más que claro, la respuesta fue: Ingeniería de Sistema y Computación. Lo que no sabía es que a
+familiares, lo tenía más que claro, la respuesta fue: Ingeniería de Sistemas y Computación. Lo que no sabía es que a
 final de cuentas esto no tendría nada que ver con lo que me imaginaba, pero tengo que admitir que tal vez fue mejor de
 lo que pensaba.
 
 En el 2004 ingresé a la Universidad de los Andes, reconocida nacional e internacionalmente por su gran nivel académico
-en el área de ingeniería para estudiar lo que siempre soñe.
+en el área de ingeniería para estudiar lo que siempre soñé.
 
 En aquella época internet se estaba empezando a masificar y era lejano para el común de la gente, los pocos que teníamos
 internet íbamos a la vertiginosa velocidad de 56 kbps usando la línea telefónica e inutilizándola durante su uso. Los
@@ -74,7 +74,7 @@ seguir profundizando en temas de desarrollo y poniéndole algo de emoción de la
 Empecé a dirigir pequeños grupos para la realización de proyectos de envergadura mediana y encontré que tenía muchas
 falencias en dirección. Busqué alternativas para formarme y me llamó la atención una en específico, era un Máster en
 Dirección de Proyectos. Pensando que era hora de hacer un cambio en mi vida y aprovechando que no tenía nada que me
-atará además de mi familia, terminé viajando a finales del 2012 a una de las ciudades más bonitas que he conocido, llena
+atara además de mi familia, terminé viajando a finales del 2012 a una de las ciudades más bonitas que he conocido, llena
 de cultura,
 historias, mitos y leyendas, además de personas muy valiosas y emprendedoras, hablo de Barcelona.
 
@@ -83,7 +83,7 @@ los más grandes festivales de metal, a esos que siempre quise tener cerca pero 
 Suramérica. Asistí a Metal Days (Tolmin, Eslovenia), Hellfest (Clisson, Francia), Leyendas de Rock (Alicante, España),
 Rock Fest BCN (Barcelona, España), Wacken (Wacken, Alemania) y muchos otros. Además tuve la fortuna de conocer a mi
 banda favorita, no solo viéndola en vivo, si no, asistiendo a la firma de autógrafos, me refiero a Ensiferum, una banda
-finesa de viking metal.
+finlandesa de viking metal.
 
 Paralelamente, tuve la oportunidad de pertenecer a los departamentos de tecnología de varias empresas con sede en mi
 nuevo hogar. En ellas conocí probablemente a los mejores profesionales de toda mi carrera y también a muchos de mis

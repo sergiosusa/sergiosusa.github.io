@@ -2,7 +2,7 @@
 layout: post
 title: Mis libros indispensables
 date: 2024-03-18 10:00:00 +0300
-description: El autoaprendizaje es la mejor herrameinta para estar al día, voy a listar los libros que considero indispensables.
+description: El autoaprendizaje es la mejor herramienta para estar al día, voy a listar los libros que considero indispensables.
 img: mis-libros-indispensables-cover.webp
 img-cover: mis-libros-indispensables-small-cover.webp
 tags: [libros,autoaprendizaje]

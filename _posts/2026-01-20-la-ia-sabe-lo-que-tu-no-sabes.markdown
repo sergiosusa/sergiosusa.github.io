@@ -32,7 +32,7 @@ Los modelos IA actualmente son, definido por una IA:
 
 <blockquote class="blockquote mt-3 p-3">
     <p class="text-muted mb-0 font-italic">
-    "Soy un modelo probabilístico autoregresivo, entrenado por máxima verosimilitud, que genera texto mediante transformers
+    "Soy un modelo probabilístico autorregresivo, entrenado por máxima verosimilitud, que genera texto mediante transformers
 con atención causal, produciendo secuencias al muestrear distribuciones condicionadas de tokens, alineadas vía RLHF y
 restringidas por políticas de seguridad."
     </p>
@@ -45,8 +45,8 @@ Quiero dejar claro que para mí el uso de la IA, per se, no es un problema, el p
 se le atribuye funciones que no debería cumplir o se le da una verosimilitud excesiva.
 
 Quien no recuerda al legendario Stack Overflow, la base de datos más grande de preguntas y respuestas generadas y
-validadas por personas. Todos sin excepción terminamos encontrado la respuesta al error que nos había estado fustigando
-por días, algunas veces de forma directa y completamente explicita, otras, infiriendo la solución básado en un caso
+validadas por personas. Todos sin excepción terminamos encontrando la respuesta al error que nos había estado fustigando
+por días, algunas veces de forma directa y completamente explícita, otras, infiriendo la solución basado en un caso
 similar al nuestro.
 
 Si tu vida dependiera de una respuesta, ¿en quién confiarías? ¿IA o Stack Overflow?
@@ -73,5 +73,5 @@ IA. El problema es que para poder tener este tipo de pensamiento tendría que te
 contrario, todo me parecería correcto.
 
 En conclusión, rompo una lanza a favor de la obtención de conocimiento desde fuentes fiables y contrastadas, ideas que
-tengan nombre y apellidos, idea que sean refutadas o enaltecidas, ideas que sean basadas en experiencias e historias que
+tengan nombre y apellidos, ideas que sean refutadas o enaltecidas, ideas que sean basadas en experiencias e historias que
 ayuden a crear este pensamiento crítico y que ayude al correcto uso de las IA.

@@ -3,7 +3,7 @@ layout: post
 title: Fiebre de microservicios por la noche
 date: 2025-06-08 10:00:00 +0300
 description:
-  Durante la Spring I/O del 2025 celebrada en Barcelona, en el curso de una entrevista, una preguntas me recordó uno de los conflictos más grandes que tiene la industria del desarrollo de software: ¿Monolito o microservicio?
+  Durante la Spring I/O del 2025 celebrada en Barcelona, en el curso de una entrevista, una pregunta me recordó uno de los conflictos más grandes que tiene la industria del desarrollo de software: ¿Monolito o microservicio?
 img: fiebre-de-microservicios-por-la-noche.webp
 img-cover: fiebre-de-microservicios-por-la-noche-cover.webp
 tags: [ programación,microservicio,monolito ]
@@ -44,7 +44,7 @@ microservicios y un monolito.
 <br />
 
 Entonces, ¿Están todos estos nuevos microservicios mal? La respuesta, es la esperada para todos los problemas complejos
-y preguntas incomodas : “depende”.
+y preguntas incómodas : “depende”.
 
 Para llegar a una decisión argumentada, he creado una lista de preguntas para ayudar identificar si un microservicio
 tiene sentido o no:
@@ -53,7 +53,7 @@ tiene sentido o no:
 - ¿La lógica de negocio del microservicio puede vivir separadamente del resto?
 - ¿El microservicio necesita o no compartir base de datos? (si tiene)
 
-(Para efectos prácticos del articulo voy a ignorar las limitaciones relacionadas con el equipo de desarrollo).
+(Para efectos prácticos del artículo voy a ignorar las limitaciones relacionadas con el equipo de desarrollo).
 
 Ahora os contaré un caso real. Hace unos años estaba en una empresa que tenía su sistema de facturación dentro de un
 ERP (EKON), generalmente, estos sistemas tienen unos modelos estándar para emitir facturas simples a proveedores y,
@@ -70,7 +70,7 @@ del PDF, la copia del PDF a un gestor de archivos o algún otro punto.
 
 La respuesta fue, para mi sorpresa, la creación del PDF. Entré a las entrañas del ERP y me encontré con una magia arcana
 muy antigua, como el sistema solo era capaz de crear una página por factura, lo que se hacía era crear N facturas y
-luego unían lo trozos dando lugar al documento final, Facturastein.
+luego unían los trozos dando lugar al documento final, Facturastein.
 
 <div class="center-text">
     <img height="200px" alt="shrek meme" src="{{site.baseurl}}/assets/images/blog/fiebre-de-microservicios-por-la-noche-2.webp" />
@@ -92,7 +92,7 @@ El camino a seguir estaba claro. En este artículo no entraré en los detalles d
 futuro cercano los contaré, lo que si diré es que fue un éxito rotundo en todo sentido.
 
 El tiempo de facturación ya no eran tres días, eran seis horas con una sola máquina muy pequeña, no llegamos a bajarlo
-más porque el cuello de botella estaba ahora en otro parte del sistema.
+más porque el cuello de botella estaba ahora en otra parte del sistema.
 
 Volviendo al tema y, para concluir, lo importante a la hora de crear o no un microservicio es que sea a partir de una
 necesidad y un análisis concienzudo y no porque está de moda, porque me gustan o porque quiero hacer uno para mi
